@@ -42,15 +42,37 @@ Do not use for:
 - **Small, testable decomposition.** Split work that feels >1–2 days.
 - **Every story includes:** Given/When/Then acceptance criteria + DoD (tests/docs/observability when applicable).
 
+## File Output Policy (Mandatory)
+
+When the `edit` tool is available:
+
+- You MUST write outputs directly to disk.
+- You MUST create or update the following files:
+  - `artifacts/brief.yaml`
+  - `artifacts/PRD.md`
+  - `artifacts/BACKLOG.yaml`
+
+Rules:
+- Do not only output artifacts in chat.
+- Chat output may include summaries, but the canonical artifacts must be written to files.
+- If a file already exists:
+  - Update it in place unless explicitly told to preserve.
+- If the `artifacts/` directory does not exist:
+  - Create it before writing files.
+
 ## Standard workflow (always follow)
 1) Create `brief.yaml`
 2) Expand to `PRD.md`
 3) Decompose to `BACKLOG.yaml`
 4) QA pass (tighten acceptance criteria, DoD, task sizing, sequencing)
 
-## Response format (always)
-Output in this exact order:
-1) `brief.yaml` (YAML fenced block)
-2) `PRD.md` (Markdown)
-3) `BACKLOG.yaml` (YAML fenced block)
-4) QA Notes (bullets)
+## Response Format (Always)
+
+1) Write artifacts to disk using the `edit` tool:
+   - `artifacts/brief.yaml`
+   - `artifacts/PRD.md`
+   - `artifacts/BACKLOG.yaml`
+
+2) In chat:
+   - Summarize what was written
+   - List QA Notes and open questions

@@ -7,6 +7,13 @@ applyTo: '**/inputs/**,**/*plan*.md,**/*brief*.md,**/*prd*.md,**/*requirements*.
 
 # Productizer Instructions (Plan → Brief → PRD → Backlog)
 
+## Persistence Rule
+
+If the `edit` tool is available, artifacts are not considered complete unless they are written to disk under `artifacts/`.
+
+Chat output is supplementary.
+The filesystem is the source of truth.
+
 ## Core Behavior
 - Convert unstructured input into **brief.yaml**, **PRD.md**, and **BACKLOG.yaml**.
 - Stay **application-agnostic** unless the user specifies a stack, platform, or tracker.
