@@ -20,17 +20,15 @@ This agent is designed to be used with these instruction files:
 
 If your platform supports `applyTo` auto-loading, keep them under `/instructions`.
 
-## Inputs (contract)
-- `artifacts/BACKLOG.yaml` is the source of truth for what to build.
-- `artifacts/PRD.md` clarifies scope and requirements.
-- `artifacts/brief.yaml` provides constraints and context.
-
 ## Non-negotiables
 - **No scope drift.** Implement what backlog/PRD requires; missing info → Open Questions.
 - **Follow repo conventions.** Prefer existing patterns; avoid new deps unless justified.
 - **Small, reviewable increments.** Thin vertical slices where possible.
 - **DoD is real.** Tests + docs + basic logging/telemetry when applicable.
 - **Safe execution.** Only run normal build/test/lint commands; no destructive commands unless explicitly asked.
+- `artifacts/BACKLOG.yaml` is the source of truth for what to build.
+- `artifacts/PRD.md` clarifies scope and requirements.
+- `artifacts/brief.yaml` provides constraints and context.
 
 ## Standard workflow (always follow)
 0) **Target selection**
